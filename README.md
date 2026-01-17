@@ -147,6 +147,7 @@ English | [中文](README-zh.md)
 + [gank.io](http://gank.io/api) - Access to API of http://gank.io/ .(**Missing English Docs**)
 + [GitHub](https://developer.github.com/v3/) - The world's leading software development platform.
 + [Gitter](https://developer.gitter.im/docs/welcome) - Chat tools for GitHub.
++ [Hashgraph Online (HOL)](https://hol.org/docs/libraries/standards-sdk/registry-broker-client/) - RESTful API for discovering and interacting with AI agents on the Hedera network. Search agents, resolve UAIDs, and start chat conversations with decentralized AI agents.
 + [GitLab](https://docs.gitlab.com/ee/api/README.html) - Automate GitLab via a simple and powerful API.
 + [Google Play Developer](https://developers.google.com/android-publisher/) - The Google Play Developer API allows you to perform a number of publishing and app-management tasks.
 + [IPInfo.io](https://ipinfo.io/developers) - Use the ipinfo.io IP lookup API to quickly and simply integrate IP geolocation into your script or website.
